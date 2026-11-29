@@ -1,0 +1,8 @@
+# Private athlete data. Never commit.
+athlete/
+CLAUDE.local.md
+
+# OS and editor noise
+.DS_Store
+Thumbs.db
+desktop.ini

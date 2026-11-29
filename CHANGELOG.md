@@ -3,7 +3,53 @@
 Newest first. Each entry says what changed for someone using GitCoach, and
 why.
 
-## 2026-11-29: simpler setup, cloud drive for private data
+## 2026-11-29: private repository, usable from a phone
+
+Your data now lives in a private copy of this repository, as plain Markdown.
+This replaces the cloud drive approach published earlier the same day.
+
+### Changed
+
+- **One route: a private copy on GitHub.** Create it from the template, connect
+  your agent once in a browser, say "set up". Three steps, no git commands.
+- **Works from the Claude phone app.** Reading, saving and syncing were
+  tested from an iPhone through the app's Code tab.
+- **"set up" checks that the repository is private** before it writes
+  anything personal, and refuses on a public repository or fork.
+- **New "Saving" rules.** After every update the coach commits and pushes
+  directly to the main branch, so the next session on any device starts from
+  current data. In testing, a cloud session left its work on a side branch
+  until it was told to push to main; the instructions now say so firmly.
+
+### Removed
+
+- **The cloud drive approach** (whole folder in OneDrive, iCloud Drive,
+  Dropbox or Google Drive) and the "A folder in a cloud drive" rules.
+
+### Why the cloud drive approach was withdrawn
+
+It worked on computers but not from a phone, and phone access matters. What
+we found when testing connectors from Claude:
+
+- OneDrive (Microsoft 365 connector): read only.
+- Google Drive connector: creates files but cannot change the content of an
+  existing one, so a log cannot be updated in place.
+- Dropbox connector: no edit tool in its published tool list; not tested.
+- Google Docs connector: edits in place and worked from an iPhone, but the
+  data is then Google Docs, not Markdown, and only agents with such a
+  connector can use it.
+
+A private repository keeps the data as plain Markdown, gives full history,
+and can be used by any agent that can work on a repository.
+
+### If you used the cloud drive version
+
+Create a private copy as the README describes, put your `athlete/` folder
+into it, and remove `athlete/` from that copy's `.gitignore`.
+
+## 2026-11-29: simpler setup, cloud drive for private data (withdrawn)
+
+Withdrawn the same day; see the entry above. Kept for the record.
 
 The goal of this release is that anyone can start in four steps without git.
 

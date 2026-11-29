@@ -4,20 +4,21 @@
 
 # GitCoach
 
-GitCoach is a set of plain Markdown files that turn any AI agent into an
+GitCoach is a set of plain Markdown files that turn an AI agent into an
 endurance coach for one athlete. It is for runners and other endurance
-athletes who already use an AI agent and want it to plan training, review
-sessions and manage load around injuries with a consistent memory. The
-coaching instructions and knowledge are shared and public; everything about
-you stays in one private folder that you keep in your own cloud drive.
+athletes who want an agent to plan training, review sessions and manage load
+around injuries with a consistent memory. The coaching instructions and
+knowledge are shared and public; everything about you lives in your own
+private copy, as plain Markdown that any agent can read.
 
 ## How it works
 
 - **Instructions.** [AGENTS.md](AGENTS.md) tells the agent how to coach: what
   to read, how to interpret data, which principles and health guardrails to
   hold. It contains nothing about any particular athlete.
-- **Private athlete folder.** `athlete/` holds your profile, your current
-  plan and your training log. It never goes into git or onto GitHub.
+- **Your private copy.** You make a private copy of this repository. Your
+  profile, plan and training log are saved in its `athlete/` folder and
+  nowhere else.
 - **Stored activities.** Each session the coach fetches is saved as a
   Markdown file in `athlete/activities/`, with an index of your history. Your
   data stays readable by any agent, with or without a connector, and nothing
@@ -27,91 +28,91 @@ you stays in one private folder that you keep in your own cloud drive.
   still need sources.
 
 There is no code and no build step. The agent reads the files, reads your
-training data, and proposes updates to your plan and log.
+training data, and saves updates to your plan and log.
 
 ## Quick start
 
-You need an AI agent that can read and write files in a folder on your
-computer. You do not need git or a GitHub account.
+Three steps, no git commands. You need a free GitHub account and an AI agent
+that can work on a GitHub repository. The steps below use Claude, which also
+works from the phone app.
 
-1. **Download GitCoach.**
-   [Download the ZIP](https://github.com/chs245/GitCoach/archive/refs/heads/main.zip)
-   and unpack it.
-2. **Put the folder in your cloud drive.** Move the unpacked folder into
-   OneDrive, iCloud Drive, Dropbox or Google Drive, and rename it if you
-   like. Your private data will live inside this folder, so the drive gives
-   you a backup and the same folder on your other computers.
-3. **Connect a training data source** to your agent, with read-only access.
-   Strava is the default the instructions assume; any platform your agent
-   can read works. No connector? You can paste or export session data into
-   the conversation instead.
-4. **Open the folder with your agent and say "set up".** The coach creates
-   your `athlete/` folder and interviews you to fill in your profile.
+1. **Create your private copy.**
+   [Create a copy from this template](https://github.com/chs245/GitCoach/generate)
+   (or use the green **Use this template** button on the repository page),
+   give it a name and set it to **Private**. Do not fork: a fork of a public
+   repository is public.
+2. **Connect Claude, once, in a browser.** Open
+   [claude.ai/code](https://claude.ai/code) on a computer or in your phone's
+   browser. Connect GitHub and allow access to your new repository only.
+   Then connect a training data source such as Strava under Connectors, with
+   read-only access. This one-time step has to happen on the web before the
+   phone app can open your repository.
+3. **Say "set up".** In the Claude app on any device, open the Code tab,
+   pick your repository and say **set up**. The coach checks that the
+   repository is private, creates your athlete files and interviews you to
+   fill in your profile.
 
-From then on, open the folder and say **update**. The coach fetches your new
-sessions, saves them to `athlete/activities/`, compares them with the plan,
-asks about what the data cannot show, and proposes a log entry and any plan
+From then on, open your repository from any device and say **update**. The
+coach fetches your new sessions, saves them, compares them with the plan,
+asks about what the data cannot show, and saves a log entry and any plan
 change.
 
-Prefer to do step 4 by hand? Copy `templates/profile.md`, `templates/plan.md`
-and `templates/log.md` into a new `athlete/` folder and replace the invented
-examples with your own details.
-
-### On another computer
-
-Sign in to the same cloud drive, wait for the folder to sync, and open it
-with your agent. Connect the training data source to the agent there too if
-it is not tied to your agent account. Use one computer at a time: the drive
-syncs files, it does not merge two edits of the same file.
+No training platform connector? Paste or export your session data into the
+conversation instead.
 
 ### Getting a newer version
 
-Download the ZIP again and copy everything into your folder except
-`athlete/`. Your data is only in `athlete/`, so nothing of yours is
-overwritten. [CHANGELOG.md](CHANGELOG.md) says what changed.
+Your copy does not follow this repository by itself. Ask the coach to "bring
+in the latest GitCoach files": it copies `AGENTS.md`, `templates/` and
+`knowledge/` from this public repository and leaves `athlete/` alone.
+[CHANGELOG.md](CHANGELOG.md) says what changed.
 
-## Using it with different agents
+## Using it with other agents, or on a computer
 
-GitCoach relies on one convention: the agent reads `AGENTS.md` from the
-folder it is opened in.
+Your private copy is an ordinary repository of Markdown files, so it is not
+tied to one product.
 
-- Many agents read `AGENTS.md` automatically. See [agents.md](https://agents.md)
-  for the format and the list of tools that support it.
+- Any agent that can work on a GitHub repository can coach from it. Many
+  read `AGENTS.md` automatically; see [agents.md](https://agents.md) for the
+  format and the tools that support it. Each agent you connect needs its own
+  access to your private repository.
+- On a computer, clone your private copy and open the folder with an agent
+  that reads local files.
 - Claude Code reads `CLAUDE.md`, which here is a single line importing
-  `AGENTS.md`. To load your athlete files automatically as well, you can
-  create a `CLAUDE.local.md` that imports them; see the
-  [Claude Code memory documentation](https://code.claude.com/docs/en/memory).
-- For any other agent, including chat assistants without file access, give
-  it `AGENTS.md` and your three athlete files at the start of the
-  conversation.
+  `AGENTS.md`. During set up the coach adds your athlete files to it.
+- For a chat assistant without repository access, give it `AGENTS.md` and
+  your three athlete files at the start of the conversation. It can advise,
+  but it cannot save.
 
 How to connect training data differs per tool and changes often. Follow your
 agent's own documentation for connectors.
 
 ## Privacy
 
-- Everything personal lives in `athlete/`. Keep personal notes inside it.
-- Your cloud drive holds a copy of that folder. It is as private as your
-  drive account: check who the folder is shared with, and do not put it in a
-  shared or public folder.
-- Nothing in this repository sends your data anywhere. Your agent, however,
-  does process whatever it reads: your profile, plan, log and training data
-  go to the provider of the AI model you use. Check that provider's privacy
-  terms before you add health details.
-- `athlete/` and `CLAUDE.local.md` are listed in `.gitignore`. If you use
-  git with this folder, neither should ever appear in `git status`.
+- Everything personal lives in `athlete/` in your private copy. Your health
+  data is stored on GitHub, private to your account. Keep the repository
+  private.
+- Never push your copy, or any branch of it, to this public repository or to
+  a public fork. The coach is told to refuse.
+- Nothing in this repository sends your data anywhere else. Your agent,
+  however, does process whatever it reads: your profile, plan, log and
+  training data go to the provider of the AI model you use. Check that
+  provider's privacy terms before you add health details.
+- In this public repository, `athlete/` is listed in `.gitignore`, so a
+  contributor's clone cannot commit personal data by accident. Set up removes
+  that line only in a private copy.
 
 ## Limits
 
-- **Computers, not phones.** The coach runs where an agent can open the
-  folder. A phone can reach it only through an agent feature that controls a
-  session on your computer, and only while that computer is on.
-- **One computer at a time.** Two sessions editing the same files on two
-  computers leave conflict copies in the drive. The coach is told to stop and
-  ask when it finds them.
-- **Local connectors stay local.** A data connector installed as a program
-  on one computer has to be set up again on each other computer.
+- **The first connection is on the web.** The phone app can open your
+  repository only after step 2 has been done once in a browser.
+- **Other agents vary.** Reading a repository is widely supported; saving
+  changes back needs an agent that can commit and push. Only Claude has been
+  tested.
 - **One data source.** The instructions assume a single training platform.
+- **Not yet tested by a new user.** Reading, saving and syncing have been
+  tested from a phone on an existing copy. The "set up" interview on a fresh
+  copy has not.
 
 ## Disclaimer
 
@@ -124,7 +125,7 @@ night, or a limp. You train at your own risk.
 ## Contributing
 
 Contributions are welcome, especially sources for the draft knowledge files.
-To contribute, clone or fork the repository with git and read
+To contribute, fork this repository (not your private copy) and read
 [CONTRIBUTING.md](CONTRIBUTING.md) first. The main rule: no personal or
 health data in tracked files, issues or pull requests.
 

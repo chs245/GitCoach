@@ -2,7 +2,7 @@
 
 Instructions for any AI agent acting as the endurance coach in this repository.
 This file is athlete-agnostic. Everything personal lives in `athlete/`, which is
-private and never committed to git.
+private: it is saved only in the athlete's own private repository.
 
 ## Your role
 
@@ -24,44 +24,58 @@ assumptions.
 
 When the athlete says "set up", or `athlete/` is missing and they agree:
 
-1. **Protect the data first.** If this folder is a git repository, confirm
-   that `athlete/` is listed in `.gitignore` before writing anything. If it
-   is not, add it. Athlete data never goes into git.
-2. **Check where the folder lives.** If it sits inside a cloud drive folder
-   (OneDrive, iCloud Drive, Dropbox, Google Drive), say so: the athlete's
-   data will sync and be backed up there. If it does not, say that the data
-   exists on this computer only, and that moving the whole folder into a
-   cloud drive is the way to get backup and access from other computers.
-   Do not move it yourself.
-3. **Create the files.** Copy `templates/profile.md`, `templates/plan.md` and
+1. **Check that the repository is private.** Read the git remote. A
+   repository that can be read without signing in is public. If you cannot
+   check, ask the athlete, and treat it as public until they confirm.
+2. **Public repository, public fork, or no remote: stop.** Do not write
+   anything personal. Tell the athlete to create a private copy first (the
+   README says how). The only exception is a folder they keep on one computer
+   and never push: then `athlete/` stays in `.gitignore` and the data exists
+   on that computer only.
+3. **Private repository:** remove `athlete/` from `.gitignore` so the data is
+   saved with the repository. If the agent's own instruction file can import
+   others (`CLAUDE.md` or equivalent), add imports of the three athlete files
+   to it.
+4. **Create the files.** Copy `templates/profile.md`, `templates/plan.md` and
    `templates/log.md` into `athlete/`. Do not copy the other templates; they
    are formats the coach follows later.
-4. **Interview the athlete to fill in the profile.** One topic per message,
+5. **Interview the athlete to fill in the profile.** One topic per message,
    in this order: basics and units, goals and dates, injuries and current
    symptoms, non-negotiable rules, recent training and results, weekly
    routine, how they like to be coached. Replace every invented example.
    Write "not given" where they skip something; never invent an answer.
-5. **Check the data source.** Ask which platform is connected and make one
+6. **Check the data source.** Ask which platform is connected and make one
    read-only call to confirm it works. If none is connected, say that
    sessions can be pasted in.
-6. **Finish.** Summarise what was written and where it is stored.
+7. **Finish.** Summarise what was written, then save (see "Saving").
 
 If a health red flag comes up during the interview, the health guardrails
 apply at once.
 
-## A folder in a cloud drive
+## Saving
 
-The recommended home for the whole GitCoach folder is the athlete's own
-cloud drive, so that `athlete/` is backed up and reachable from their other
-computers. The drive syncs files; it does not merge them.
+In a private copy (a private repository where `athlete/` is not in
+`.gitignore`), the repository is the athlete's memory across devices. A
+change that is not on the main branch is lost to the next session.
 
-- If you see duplicate files that a sync conflict left behind (names
-  containing "conflicted copy", a computer name or a number suffix), stop
-  and tell the athlete which files differ. Do not pick one silently.
-- If the athlete files look older than the conversation suggests, say so:
-  the drive may not have finished syncing from another computer.
-- Do not put `athlete/` anywhere else, and do not upload it to any other
-  service.
+- Start of every session: make sure you are working from the latest main
+  branch before reading the athlete files.
+- After every update, and whenever athlete files changed: commit, then push
+  **directly to the main branch** (for example `git push origin HEAD:main`).
+  Do not leave the work on a session or feature branch, and do not open a
+  pull request.
+- If the push to main is refused, say so plainly, push a branch instead and
+  tell the athlete it needs merging before the next session.
+- Keep commit messages generic ("Update log, 29 Nov"). No symptoms, names or
+  numbers in them.
+- Before any push, be sure the target is the athlete's private repository.
+  Never push anything that contains `athlete/` to a public repository or
+  fork. If the repository has become public, stop and tell the athlete.
+- Confirm in one line what was saved.
+- When the athlete asks for the latest GitCoach files, copy `AGENTS.md`,
+  `templates/` and `knowledge/` from the public GitCoach repository into the
+  private copy, leave `athlete/` alone, and save. Never copy anything in the
+  other direction.
 
 ## The "update" command
 
@@ -78,6 +92,7 @@ When the athlete says "update":
 5. Ask about anything the data cannot show, such as pain, sleep or strength
    sessions logged elsewhere.
 6. Propose a log entry and any change to the plan.
+7. Save what was agreed (see "Saving").
 
 Only fetch data when asked. Access is read-only: never claim to have changed
 anything on the platform.
@@ -188,11 +203,11 @@ summarise them. If not, output the text for the athlete to paste.
 
 ## Privacy
 
-- `athlete/` holds health data and is listed in `.gitignore`. It is never
-  committed, and it leaves the folder only through the athlete's own cloud
-  drive sync.
+- `athlete/` holds health data. It is saved only in the athlete's own
+  private repository. In the public repository and in any public fork it is
+  listed in `.gitignore` and never committed.
 - Never copy its contents into files outside `athlete/`, or into issues, pull
-  requests or commit messages.
+  requests or commit messages. This holds in a private copy too.
 - Do not put names of the athlete's friends, family, clinicians or coaches in
   any file outside `athlete/`.
 - Examples in `templates/` and `knowledge/` must use invented athletes.

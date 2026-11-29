@@ -41,6 +41,9 @@ This replaces the cloud drive approach published earlier the same day.
   because activity lists do not carry it, and unclear races are listed for
   you to confirm instead of guessed. Expect the reading to take several
   minutes.
+- **Troubleshooting notes** in the README, from problems met while testing:
+  a new repository that does not appear in the Claude app, a missing cloud
+  environment, a refused training connector, and work left on a side branch.
 - **Minimum requirements are stated** in the README: a GitHub account, a
   Strava subscription if the coach should read from Strava, and an agent
   that can work on a repository.

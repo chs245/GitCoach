@@ -67,7 +67,9 @@ training data, and saves updates to your plan and log.
    repository is public.
 2. **Connect Claude, once, in a browser.** Open
    [claude.ai/code](https://claude.ai/code) on a computer or in your phone's
-   browser. Connect GitHub and allow access to your new repository only.
+   browser. Connect GitHub and allow access to your new repository only. If
+   GitHub was already connected, add the new repository to Claude's access
+   (see [If something does not work](#if-something-does-not-work)).
    Then connect a training data source such as Strava under Connectors, with
    read-only access. This one-time step has to happen on the web before the
    phone app can open your repository.
@@ -85,6 +87,29 @@ change.
 
 No training platform connector? Paste or export your session data into the
 conversation instead.
+
+### If something does not work
+
+- **Your repository does not appear in the Claude app.** Claude only sees
+  the repositories you have allowed, and one created later is not added
+  automatically. On GitHub, open
+  [Settings → Applications](https://github.com/settings/installations), choose
+  **Configure** next to Claude, add your repository under "Repository
+  access" and press **Save**. Then reopen the repository list in the app.
+  This is the usual cause when GitHub was already connected to Claude before
+  you created your copy.
+- **The app says there is no cloud environment.** Step 2 has not been done
+  yet. Open [claude.ai/code](https://claude.ai/code) in a browser once and
+  complete the setup there, then return to the app.
+- **The coach cannot read your training.** The Strava connector needs an
+  active Strava subscription, and it has to be switched on for the session.
+  Without it, paste or export your sessions into the conversation.
+- **The coach knows nothing about you in a new session.** Check that you
+  opened your private copy and not this public repository. If you did, the
+  last session may have saved its work on a side branch: ask the coach to
+  "push your changes to main".
+- **Set up seems stuck.** Reading a year of training takes several minutes.
+  The coach says so before it starts.
 
 ## Your copy and this repository
 

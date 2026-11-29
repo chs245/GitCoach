@@ -9,7 +9,8 @@ templates, corrections with sources.
    requests or commit messages. That includes your own data and anyone
    else's: names, places, clinics, clubs, dates of birth, injuries, results.
    Before you open a pull request, run `git status` and check that nothing
-   under `athlete/` and no `CLAUDE.local.md` is included.
+   under `athlete/` and no `CLAUDE.local.md` is included. Contribute from a
+   fork of the public repository, never from your private copy.
 2. **Examples use invented athletes.** Make them obviously fictional and do
    not base them on a real person.
 3. **Keep `AGENTS.md` athlete-agnostic.** If an instruction only makes sense

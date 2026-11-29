@@ -81,9 +81,10 @@ copy holds the same files plus `athlete/`. Files move from public to private
 only.
 
 - **Bringing in the latest files.** When the athlete asks for the latest
-  GitCoach files, replace `AGENTS.md`, `templates/`, `knowledge/`,
-  `README.md` and `CHANGELOG.md` in the private copy with the current public
-  versions, then save. Tell the athlete what changed, from `CHANGELOG.md`.
+  GitCoach files, replace everything in the private copy with the current
+  public versions, except the three items below, then save. Remove coach
+  files that no longer exist in the public repository. Tell the athlete what
+  changed, from `CHANGELOG.md`.
 - **Never replace** `athlete/`, `CLAUDE.md` or `.gitignore` during a refresh.
   The last two differ between the repositories on purpose: the public
   versions would stop the private copy loading and saving the athlete files.

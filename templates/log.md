@@ -1,4 +1,4 @@
-Private. Becomes athlete/log.md in your private copy. Never make it public.
+Private. This file belongs in athlete/ in your private copy. Never make it public.
 
 # Training log
 

@@ -70,7 +70,7 @@ ever move one way, from public to private.
 | Content | This public repository | Your private copy |
 | --- | --- | --- |
 | `AGENTS.md`, `templates/`, `knowledge/` | The originals | Copies, refreshed when you ask |
-| `README.md`, `CHANGELOG.md`, licence, logo | The originals | Copies |
+| `README.md`, `CHANGELOG.md`, other documents, logo | The originals | Copies, refreshed when you ask |
 | `athlete/`: profile, plan, log, activities | Never | The only place it exists |
 | `CLAUDE.md` | One line that loads `AGENTS.md` | The same, plus your athlete files |
 | `.gitignore` | Keeps `athlete/` out | Lets `athlete/` in |
@@ -92,8 +92,8 @@ ever move one way, from public to private.
 
 The two repositories are not linked, and nothing syncs by itself. When this
 repository improves, ask your coach to "bring in the latest GitCoach files".
-It replaces `AGENTS.md`, `templates/`, `knowledge/`, `README.md` and
-`CHANGELOG.md` in your copy with the current public versions and saves.
+It replaces the coach files and the documentation in your copy with the
+current public versions and saves.
 [CHANGELOG.md](CHANGELOG.md) says what changed.
 
 Three things are never touched by a refresh:

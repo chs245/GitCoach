@@ -1,4 +1,4 @@
-Private. Becomes athlete/profile.md in your private copy. Never make it public.
+Private. This file belongs in athlete/ in your private copy. Never make it public.
 
 # Athlete profile
 

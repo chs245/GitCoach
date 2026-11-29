@@ -1,4 +1,4 @@
-Private. Copy to athlete/profile.md and never commit it.
+Private. Becomes athlete/profile.md in your private copy. Never make it public.
 
 # Athlete profile
 

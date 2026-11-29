@@ -1,4 +1,4 @@
-Private. Copy to athlete/plan.md and never commit it.
+Private. Becomes athlete/plan.md in your private copy. Never make it public.
 
 # Training plan
 

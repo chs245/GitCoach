@@ -1,4 +1,5 @@
-# Private athlete data. Never commit.
+# Athlete data stays out of the public repository.
+# "set up" removes the athlete/ line in a private copy only.
 athlete/
 CLAUDE.local.md
 

@@ -1,5 +1,5 @@
-Private once filled in. Lives at athlete/activities/index.md and is never
-committed. The agent maintains it; you do not need to copy this file. The
+Private once filled in. Lives at athlete/activities/index.md, in your
+private copy only. The agent maintains it; you do not need to copy this file. The
 example rows below are invented.
 
 # Activity index

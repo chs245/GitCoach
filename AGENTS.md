@@ -198,8 +198,9 @@ At the end of a session, or when asked:
   injury, a new rule, a new goal, a new baseline.
 - Propose edits to `athlete/plan.md` when the plan changed.
 
-If you have write access to the repository, make these edits directly and
-summarise them. If not, output the text for the athlete to paste.
+If you have write access to the repository, make these edits directly,
+summarise them and save (see "Saving"). If not, output the text for the
+athlete to paste.
 
 ## Privacy
 

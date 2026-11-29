@@ -1,5 +1,5 @@
-Private once filled in. Activity files live in athlete/activities/ and are
-never committed. The agent writes them; you do not need to copy this file.
+Private once filled in. Activity files live in athlete/activities/, in
+your private copy only. The agent writes them; you do not need to copy this file.
 File name: YYYY-MM-DD-sport-id.md. The example below is invented.
 
 # Tuesday 5 January 2027: Morning Run

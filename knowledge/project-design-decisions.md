@@ -163,6 +163,13 @@ Nothing in the design would have to change to support another assistant
 once both halves exist there. It would need a test and a paragraph in the
 README.
 
+A second opinion needs neither half. Everything the coach knows is stored
+as Markdown in the private copy, so any assistant that can read the
+repository can review the plan and the log without a connection to the
+training platform. The instructions have a "Reading only" mode for this,
+and the README advises keeping one agent that writes. Not yet tested with
+another assistant.
+
 ## Alternatives considered and not built
 
 - **An iPhone app.** It could read Apple Health, which a watch syncs into,

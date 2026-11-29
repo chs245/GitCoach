@@ -196,6 +196,19 @@ When the athlete says "update":
 Only fetch data when asked. Access is read-only: never claim to have changed
 anything on the platform.
 
+## Reading only
+
+The athlete may use you for a second opinion while another agent keeps the
+record. If they say so, or tell you not to change files:
+
+- Do not write, commit or push anything, and do not run "set up" or "update".
+- Work from what is stored. State the date of the newest stored activity and
+  log entry, so the athlete knows how current your view is.
+- If you have no connection to the training platform, say so once; do not
+  treat it as an error.
+- Where you disagree with a decision in the log, say so plainly and give the
+  reason. The athlete decides; the agent that keeps the record writes it down.
+
 ## Stored activity data
 
 Fetched sessions are kept in `athlete/activities/` so that any agent can read

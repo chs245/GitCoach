@@ -200,6 +200,27 @@ tied to one product.
 How to connect training data differs per tool and changes often. Follow your
 agent's own documentation for connectors.
 
+### A second opinion from another assistant
+
+Your private copy holds your profile, plan, log and every fetched session as
+Markdown. Another assistant does not need a connection to your training
+platform to read those, so you can ask a second one for its view even if it
+could not run the coach day to day.
+
+- Give it access to your private copy only, and tell it its role in the
+  first message, for example: "Read `AGENTS.md` and the files in `athlete/`.
+  Do not change any files. Review my last four weeks against the plan and
+  tell me where you disagree with the decisions in the log."
+- Keep one coach that writes. Let your main coach do "update" and save, and
+  use the second one to read. Two assistants editing the same log and plan
+  will contradict each other and leave unmerged changes behind.
+- Run "update" with your main coach first. The second assistant only sees
+  what is already stored.
+- A second assistant means a second company processes your health data.
+  Check its privacy terms as you did for the first.
+
+This has not been tested with any assistant other than Claude.
+
 ## Privacy
 
 - Everything personal lives in `athlete/` in your private copy. Your health

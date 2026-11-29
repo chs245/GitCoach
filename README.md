@@ -4,12 +4,24 @@
 
 # GitCoach
 
-GitCoach is a set of plain Markdown files that turn an AI agent into an
-endurance coach for one athlete. It is for runners and other endurance
-athletes who want an agent to plan training, review sessions and manage load
-around injuries with a consistent memory. The coaching instructions and
-knowledge are shared and public; everything about you lives in your own
-private copy, as plain Markdown that any agent can read.
+**An AI endurance coach whose memory you own.** GitCoach turns an AI agent
+into a coach that plans your training, reviews your sessions and manages
+load around injuries. Everything it knows about you is plain text in your
+own private repository, and that changes what you can do with it:
+
+- **You can read and correct what the coach believes about you.** Your
+  profile, your rules and your plan are files you can open, not a hidden
+  model of you inside an app.
+- **Every decision has a history.** You can see when the plan changed and
+  why, back to the first day.
+- **You are not locked in.** Change assistants next year and your whole
+  training history comes with you.
+- **Any assistant can check another's work.** Ask a second AI to read the
+  same files and tell you where it disagrees with your coach.
+
+It is for runners and other endurance athletes who already use an AI
+assistant. The coaching instructions and knowledge are shared and public;
+everything about you stays in your private copy.
 
 ## How it works
 

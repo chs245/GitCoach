@@ -97,7 +97,9 @@ When the athlete says "set up", or `athlete/` is missing and they agree:
    that stopped, how they like to be coached. Write "not given" where they
    skip something; never invent an answer.
 9. **Finish.** Check that no "not asked yet" and no invented example is left
-   in the profile. Summarise what was written, then save (see "Saving").
+   in the profile, and remove the template's own guidance lines (the
+   sentences under each heading that explain what to write there).
+   Summarise what was written, then save (see "Saving").
 
 If a health red flag comes up during the interview, the health guardrails
 apply at once.

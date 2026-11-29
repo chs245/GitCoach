@@ -93,8 +93,31 @@ only.
 - **Do not edit the coach files in a private copy.** A change to `AGENTS.md`,
   `templates/` or `knowledge/` made there is lost at the next refresh. If the
   athlete wants the coach to behave differently for them, write the rule in
-  their profile. If the change would help every athlete, say so and point
-  them to the Contributing section of the README; do not make it here.
+  their profile. If the change would help every athlete, do not make it
+  here: suggest it (see below).
+- **Suggesting an improvement.** When the athlete asks, or when you notice
+  that the instructions handled something badly in a way that is not about
+  this athlete, offer to send a suggestion to the public repository. At most
+  one offer per session.
+  1. Draft two short texts: the situation in general terms, and the change
+     you propose. Use an invented athlete in any example. Leave out every
+     personal detail: names, places, dates, results, paces, injuries,
+     symptoms.
+  2. Show the draft to the athlete and wait for their agreement.
+  3. Give them this link with the texts URL-encoded and the whole link under
+     1,500 characters:
+     `https://github.com/chs245/GitCoach/issues/new?template=coach-suggestion.yml&title=Coach+suggestion:+SHORT+TITLE&situation=SITUATION&proposal=PROPOSAL`
+  4. The athlete opens it, reads it once more and submits it themselves.
+     Never submit it for them, and never push a change to the public
+     repository from a private copy.
+- **Checking for a newer version.** During "update", compare the newest
+  heading in the public `CHANGELOG.md`
+  (https://raw.githubusercontent.com/chs245/GitCoach/main/CHANGELOG.md) with
+  the one in the private copy. If the public one is newer, say in one line
+  what changed and offer to bring in the latest files. If they decline, note
+  it in the log entry and do not offer again until the public release log
+  changes. If the public repository cannot be reached, skip the check without
+  comment.
 
 ## The "update" command
 

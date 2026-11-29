@@ -25,6 +25,13 @@ This replaces the cloud drive approach published earlier the same day.
   how to get a newer version, and why `CLAUDE.md` and `.gitignore` are never
   replaced. The coach follows matching rules in `AGENTS.md` and no longer
   edits the coach files inside a private copy.
+- **Improvements can flow back.** The coach can draft a suggestion in general
+  terms and hand you a link that opens a pre-filled "Coach suggestion" issue
+  on the public repository. You read it and submit it yourself; nothing
+  personal is sent, and nothing is sent without you.
+- **The coach checks for a newer version** during an update and offers to
+  bring in the latest files. It never refreshes without asking.
+- **Getting-started slides** at the top of the README's quick start.
 
 ### Removed
 

@@ -3,6 +3,11 @@
 Contributions are welcome: better instructions, new knowledge topics, clearer
 templates, corrections with sources.
 
+The quickest way to contribute is a
+[coach suggestion](https://github.com/chs245/GitCoach/issues/new?template=coach-suggestion.yml):
+a short issue describing a situation and the change you propose. Your coach
+can draft one for you. The rules below apply to suggestions too.
+
 ## Rules
 
 1. **No personal or health data.** Not in tracked files, issues, pull

@@ -95,7 +95,7 @@ ever move one way, from public to private.
   does it for you.
 - **How the coach behaves for everyone** is changed here, in the public
   repository: a better rule in `AGENTS.md`, a new knowledge file, a clearer
-  template. See [Contributing](#contributing).
+  template. See [Sending an improvement back](#sending-an-improvement-back).
 - **How the coach behaves for you alone** belongs in your profile, for
   example under your non-negotiable rules. Do not edit `AGENTS.md`,
   `templates/` or `knowledge/` in your private copy: the next refresh
@@ -109,6 +109,10 @@ It replaces the coach files and the documentation in your copy with the
 current public versions and saves.
 [CHANGELOG.md](CHANGELOG.md) says what changed.
 
+You do not have to remember to check. During an update the coach compares
+the release log here with the one in your copy, and offers the refresh when
+there is something new. It never refreshes without asking.
+
 Three things are never touched by a refresh:
 
 - `athlete/`, which holds everything about you.
@@ -116,12 +120,27 @@ Three things are never touched by a refresh:
   purpose. With the public versions, your copy would stop loading your
   athlete files and would stop saving them.
 
-### Nothing goes back
+### Sending an improvement back
 
 Your private copy is never pushed to this repository, to a fork of it, or to
-any public place. The coach is told to refuse. If you want to contribute an
-improvement, make it in a separate fork of this repository that contains
-none of your data.
+any public place. The coach is told to refuse. Ideas travel a different way:
+
+1. Tell your coach "suggest this as an improvement", or accept when it
+   offers. It offers when the instructions handled something badly in a way
+   that is not about you.
+2. The coach drafts the suggestion in general terms, with an invented
+   athlete in any example and none of your details, and shows it to you.
+3. It gives you a link that opens a
+   [coach suggestion](https://github.com/chs245/GitCoach/issues/new?template=coach-suggestion.yml)
+   on this repository with the text filled in. You read it once more and
+   submit it yourself. This needs a GitHub account, which you already have.
+
+Your tap is the privacy check: nothing reaches this public repository
+without you reading it first. A maintainer then reviews the suggestion, and
+an accepted change reaches every copy through the next refresh.
+
+To change files yourself, make the change in a separate fork of this
+repository that contains none of your data. See [Contributing](#contributing).
 
 ## Using it with other agents, or on a computer
 

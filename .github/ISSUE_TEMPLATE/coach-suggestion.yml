@@ -1,0 +1,46 @@
+name: Coach suggestion
+description: Suggest a change to how the coach behaves for every athlete.
+title: "Coach suggestion: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This repository is public. Describe the situation in general terms and
+        use an invented athlete in any example. Do not include names, places,
+        dates, results, injuries or any other personal or health details.
+  - type: textarea
+    id: situation
+    attributes:
+      label: Situation
+      description: What happened that the current instructions handle badly, in general terms.
+      placeholder: An athlete reports a run cut short by weather. The coach treats it as a missed session.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed change
+      description: The rule or wording you suggest, short enough to apply directly.
+      placeholder: Ask why a session was shortened before judging it against the plan.
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Where it belongs
+      options:
+        - AGENTS.md (how the coach behaves)
+        - templates (profile, plan, log, activity formats)
+        - knowledge (coaching topics)
+        - README or other documentation
+        - Not sure
+    validations:
+      required: true
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy check
+      options:
+        - label: I have read the text above and it contains no personal or health details.
+          required: true

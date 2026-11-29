@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-labelledby="t d">
+  <title id="t">GitCoach, getting started, slide 1 of 6: An AI endurance coach that remembers you</title>
+  <desc id="d">Plain Markdown files turn an AI agent into your coach: it plans training, reviews your sessions and manages load around injuries. Three steps. No git commands.</desc>
+  <rect width="800" height="500" rx="28" fill="#14213d"/>
+  <g transform="translate(56 44) scale(0.1016)">
+    <path d="M136 72 H376 A72 72 0 0 1 448 144 V304 A72 72 0 0 1 376 376 H232 L136 452 V376 A72 72 0 0 1 64 304 V144 A72 72 0 0 1 136 72 Z" fill="#f77f3f"/>
+    <g transform="translate(116 74) scale(0.5664)"><circle cx="330" cy="112" r="40" fill="#ffffff"/><g fill="none" stroke="#ffffff" stroke-width="40" stroke-linecap="round" stroke-linejoin="round"><path d="M296 186 L236 306"/><path d="M296 190 L362 236 L420 206"/><path d="M290 196 L214 196 L170 256"/><path d="M236 306 L326 336 L316 430"/><path d="M236 306 L176 376 L92 388"/></g></g>
+  </g>
+  <text x="118" y="80" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" font-weight="600" fill="#f77f3f">GitCoach</text>
+  <text x="744" y="80" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" fill="#8d99b5">1 / 6</text>
+  <text x="56" y="158" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="46" font-weight="700" fill="#ffffff">An AI endurance coach</text>
+  <text x="56" y="214" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="46" font-weight="700" fill="#ffffff">that remembers you</text>
+  <text x="56" y="276" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" fill="#dbe2f0">Plain Markdown files turn an AI agent into</text>
+  <text x="56" y="314" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" fill="#dbe2f0">your coach: it plans training, reviews your</text>
+  <text x="56" y="352" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" fill="#dbe2f0">sessions and manages load around injuries.</text>
+  <rect x="56" y="424" width="6" height="34" rx="3" fill="#f77f3f"/>
+  <text x="78" y="449" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" fill="#ffd9c2">Three steps. No git commands.</text>
+</svg>

@@ -33,6 +33,19 @@ training data, and saves updates to your plan and log.
 
 ## Quick start
 
+<p align="center">
+  <img src="assets/start-1.svg" width="49%" alt="GitCoach: an AI endurance coach that remembers you. Three steps, no git commands.">
+  <img src="assets/start-2.svg" width="49%" alt="Step 1 of 3: create your private copy from the template and set it to Private. Do not fork.">
+</p>
+<p align="center">
+  <img src="assets/start-3.svg" width="49%" alt="Step 2 of 3: connect Claude once in a browser at claude.ai/code, with GitHub and Strava.">
+  <img src="assets/start-4.svg" width="49%" alt="Step 3 of 3: in the Claude app, open the Code tab, pick your repository and say set up.">
+</p>
+<p align="center">
+  <img src="assets/start-5.svg" width="49%" alt="Every day: say update. The coach fetches your sessions, compares them with the plan and saves a log entry.">
+  <img src="assets/start-6.svg" width="49%" alt="Your data: private, plain Markdown and portable. Nothing flows back to the public project.">
+</p>
+
 Three steps, no git commands. You need a free GitHub account and an AI agent
 that can work on a GitHub repository. The steps below use Claude, which also
 works from the phone app.

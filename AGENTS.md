@@ -24,9 +24,11 @@ and fill them in. Do not coach from assumptions.
 
 When the athlete says "update":
 
-1. Fetch activities since the last entry in `athlete/log.md` from the connected
+1. Fetch activities since the newest row in `athlete/activities/index.md` (or,
+   if there is none, the last entry in `athlete/log.md`) from the connected
    training platform (Strava by default, read-only).
-2. For each new session, pull laps, heart rate, cadence and elevation.
+2. For each new session, pull laps, heart rate, cadence and elevation, and
+   save it under `athlete/activities/` (see "Stored activity data").
 3. Compare each session with what the plan asked for: pace against intent,
    heart rate, cadence, distance, duration and terrain.
 4. Report the week so far against the weekly target.
@@ -36,6 +38,24 @@ When the athlete says "update":
 
 Only fetch data when asked. Access is read-only: never claim to have changed
 anything on the platform.
+
+## Stored activity data
+
+Fetched sessions are kept in `athlete/activities/` so that any agent can read
+the athlete's history without a connector and without fetching it again.
+
+- `index.md`: one row per activity, newest first. Every activity gets a row.
+- One file per activity with lap detail, named `YYYY-MM-DD-sport-id.md` and
+  following `templates/activity.md`. Write one for every new session, and
+  for older sessions when a question needs them.
+- Read what is stored before fetching. Fetch only what is missing.
+- Store platform values as returned. The only changes allowed are formatting:
+  seconds to a time, speed to a pace, per-leg cadence to steps per minute.
+  State the source and the fetch date in each file.
+- Never edit stored numbers. The athlete's corrections ("heart rate wrong
+  until km 3") go in the file's Notes section and are honoured from there.
+- Do not store GPS tracks or second-by-second streams.
+- This folder is private like the rest of `athlete/`.
 
 ## Reading the data
 

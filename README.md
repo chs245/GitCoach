@@ -15,6 +15,10 @@ you stays in a private folder on your own machine.
 - **Private athlete folder.** `athlete/` holds your profile, your current
   plan and your training log. It is listed in `.gitignore` and is never
   committed.
+- **Stored activities.** Each session the coach fetches is saved as a
+  Markdown file in `athlete/activities/`, with an index of your history. Your
+  data stays readable by any agent, with or without a connector, and nothing
+  is fetched twice.
 - **Shared knowledge.** [knowledge/](knowledge/README.md) holds coaching
   topics that apply to many athletes, one per file. Most are drafts that
   still need sources.
@@ -52,8 +56,9 @@ training data, and proposes updates to your plan and log.
    can read works. No connector? Paste or export your session data into the
    conversation instead.
 5. Open the repository folder with your agent and say **update**. The coach
-   fetches your new sessions, compares them with the plan, asks about what
-   the data cannot show, and proposes a log entry and any plan change.
+   fetches your new sessions, saves them to `athlete/activities/`, compares
+   them with the plan, asks about what the data cannot show, and proposes a
+   log entry and any plan change.
 
 ## Using it with different agents
 

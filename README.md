@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/logo.svg" alt="GitCoach logo" width="120">
+</p>
+
 # GitCoach
 
 GitCoach is a set of plain Markdown files that turn any AI agent into an

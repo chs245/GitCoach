@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="GitCoach logo">
+  <title>GitCoach</title>
+  <!-- A runner inside a speech bubble: advice about your training. -->
+  <rect width="512" height="512" rx="112" fill="#14213d"/>
+  <path d="M136 72 H376 A72 72 0 0 1 448 144 V304 A72 72 0 0 1 376 376 H232 L136 452 V376 A72 72 0 0 1 64 304 V144 A72 72 0 0 1 136 72 Z" fill="#f77f3f"/>
+  <g transform="translate(116 74) scale(0.5664)">
+    <circle cx="330" cy="112" r="40" fill="#ffffff"/>
+    <g fill="none" stroke="#ffffff" stroke-width="40" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M296 186 L236 306"/>
+      <path d="M296 190 L362 236 L420 206"/>
+      <path d="M290 196 L214 196 L170 256"/>
+      <path d="M236 306 L326 336 L316 430"/>
+      <path d="M236 306 L176 376 L92 388"/>
+    </g>
+  </g>
+</svg>

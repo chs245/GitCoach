@@ -29,12 +29,14 @@ When the athlete says "update":
    training platform (Strava by default, read-only).
 2. For each new session, pull laps, heart rate, cadence and elevation, and
    save it under `athlete/activities/` (see "Stored activity data").
-3. Compare each session with what the plan asked for: pace against intent,
+3. If the profile names a second platform, pull from it what the first lacks
+   (see "A second platform").
+4. Compare each session with what the plan asked for: pace against intent,
    heart rate, cadence, distance, duration and terrain.
-4. Report the week so far against the weekly target.
-5. Ask about anything the data cannot show, such as pain, sleep or strength
+5. Report the week so far against the weekly target.
+6. Ask about anything the data cannot show, such as pain, sleep or strength
    sessions logged elsewhere.
-6. Propose a log entry and any change to the plan.
+7. Propose a log entry and any change to the plan.
 
 Only fetch data when asked. Access is read-only: never claim to have changed
 anything on the platform.
@@ -56,6 +58,27 @@ the athlete's history without a connector and without fetching it again.
   until km 3") go in the file's Notes section and are honoured from there.
 - Do not store GPS tracks or second-by-second streams.
 - This folder is private like the rest of `athlete/`.
+
+## A second platform
+
+Some athletes connect a second source, such as the watch maker's own
+platform, for data the first does not carry. Use it only when the profile
+names it and says what to pull.
+
+- The first platform stays the record of what was done. The second adds to
+  it and never replaces it.
+- Per session: store the extra values in their own file beside the main one,
+  named `YYYY-MM-DD-sport-platform-id.md` and following
+  `templates/activity-second-source.md`. Name the matching activity on the
+  first platform. Leave the main file untouched.
+- Daily recovery values (sleep, heart-rate variability, resting heart rate,
+  readiness): store them in `athlete/recovery.md`, one row per day, following
+  `templates/recovery.md`, when the profile asks for that.
+- Never merge sources. When they disagree, keep both and say which you used.
+- The storage rules above apply: values as returned, never edited, no
+  streams.
+- Scores such as readiness, training effect and sleep score are the device's
+  own estimates. Report them as such, and let symptoms outrank them.
 
 ## Reading the data
 

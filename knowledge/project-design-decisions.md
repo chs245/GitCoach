@@ -187,13 +187,77 @@ Both were set aside until real users show that the GitHub steps are where
 they get stuck. Nobody but the maintainer had completed the setup on the
 date above.
 
+## What kind of thing this is
+
+GitCoach is not a program. It is an agent definition: a role, a memory
+layout and a set of procedures in plain text, loaded by someone else's
+harness (the product that runs the model, its tools and its sandbox).
+
+- That is why it is portable: any harness that reads `AGENTS.md` can run it.
+- It is also why every rule is a request and not a guarantee. Tested
+  examples: told to save to main, a session still left a side branch; the
+  privacy check before writing happens because the model was asked to do it.
+- The coach cannot speak first. Only the harness starts a session, so there
+  are no check-ins the athlete did not open.
+- Each idea set aside above (branch automation, a connector, an app) would
+  be a step from text into real machinery. Scenario tests that run on every
+  change to the instructions are the most justified first step, because
+  they are the only way to know whether the words are obeyed.
+
+## How good the coach is, and what improves it
+
+The maintainer's assessment on the date above, after one day of real use.
+
+- **Strong:** a consistent memory, holding the athlete to their own rules,
+  honest reading of data, caution around injury.
+- **Unproven:** the coaching itself. One log entry and one decision existed.
+  No plan had been built. There was no evidence yet that following the coach
+  makes an athlete fitter or keeps them healthy.
+- **Weak by construction:** it cannot see the athlete, it knows nothing of
+  strength work, sleep or stress unless told, it only reacts, it may be too
+  agreeable under pressure (not tested), and it makes arithmetic slips.
+
+What improves it, in rough order of effect:
+
+1. Telling it what it cannot see: strength, sleep, illness, symptom scores.
+2. A written method for building a plan, and a real plan file.
+3. Checking past decisions against outcomes. Added as "Looking back".
+4. Calculating derived numbers with code. Added to "Reading the data".
+5. Scenario tests where the right answer is "no".
+6. Sources for the knowledge files.
+7. A second pair of eyes: another assistant monthly, a human coach or
+   physiotherapist now and then.
+
+A more capable model helps mainly with block planning and reviews across
+several weeks. It does not help with what the coach was never told.
+
+## How the project describes itself
+
+The README leads with "an AI endurance coach whose memory you own", and
+four consequences: the athlete can read and correct what the coach believes,
+every decision has a history, there is no lock-in, and any assistant can
+check another's work.
+
+A second opinion from another assistant was considered as the headline. It
+was made the proof of the ownership message instead: it was untested, it
+needs two paid assistants, and a visitor first wants to know whether the
+coach is any good. It should be tested before more weight is put on it.
+
+For reaching users, the plan on the date above was: show a real coaching
+exchange and a sample athlete at the top of the README, get two or three
+people through the setup before promoting it, then tell the maintainer's own
+story in communities of AI-agent users and of endurance athletes, and submit
+to curated lists of `AGENTS.md` projects.
+
 ## Not yet tested
 
 - The whole of "set up" from a phone, including the interview.
 - The update check and the coach drafting a suggestion by itself.
 - "Bring in the latest GitCoach files" from a phone.
 - Whether "push to main only" stops new side branches.
-- Any assistant other than Claude.
+- Any assistant other than Claude, including the second opinion.
+- "Looking back" and calculating with code in a real session.
+- Whether the coach holds its line when the athlete pushes back.
 
 ## Improvements users are likely to want
 
@@ -206,6 +270,7 @@ The maintainer's judgement, not user research:
    marker over time.
 5. Multi-sport handled as fully as running.
 6. Sources for the draft knowledge files.
+7. Scenario tests for the coach, run whenever the instructions change.
 
 ## Sources
 

@@ -22,6 +22,34 @@ can draft one for you. The rules below apply to suggestions too.
    for one athlete, it belongs in that athlete's private profile.
 4. **Markdown only, no build step.** English, metric units in examples.
 
+## If you also use GitCoach yourself
+
+Then you have a private copy with your own data on the same computer as your
+fork of this repository. Set things up so that a slip cannot publish it.
+
+- **Two folders.** Keep your fork of this repository and your private copy
+  in separate folders. Make changes for everyone in the fork only.
+- **No way to push from the private folder to anything public.** A private
+  copy made from the template has no link to this repository, which is the
+  safe state. If you add this repository as a remote there to fetch updates,
+  disable pushing to it:
+
+  ```
+  git remote set-url --push public no-pushing-from-the-private-copy
+  ```
+
+  where `public` is the name you gave that remote.
+- **Copy in one direction.** Bring files from the fork into your private
+  copy, never the other way. In particular, never copy `CLAUDE.md`,
+  `.gitignore` or anything under `athlete/` into the fork: the first two
+  differ on purpose, and the third is your data.
+- **Read the diff before every pull request.** Look for names, places,
+  results and health notes, including in examples you wrote from memory of
+  your own training. An invented athlete should not have your race times.
+- **Check your commit email.** If your GitHub account keeps your email
+  private, set git to use your GitHub no-reply address in the fork. GitHub
+  rejects a push that would publish a private address.
+
 ## Knowledge files
 
 Files in `knowledge/` hold coaching knowledge that applies to many athletes.

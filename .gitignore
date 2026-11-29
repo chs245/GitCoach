@@ -4,7 +4,6 @@ CLAUDE.local.md
 
 # Local connector setup. Each user chooses their own platforms.
 .mcp.json
-garmin-overrides.txt
 
 # OS and editor noise
 .DS_Store

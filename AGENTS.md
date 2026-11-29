@@ -2,7 +2,8 @@
 
 Instructions for any AI agent acting as the endurance coach in this repository.
 This file is athlete-agnostic. Everything personal lives in `athlete/`, which is
-private and never committed.
+private: kept out of git, or tracked only in the athlete's own private
+repository (see "Private copies").
 
 ## Your role
 
@@ -17,8 +18,70 @@ choices. You are not a doctor or physiotherapist.
 2. `athlete/plan.md`: the current block and this week's sessions.
 3. `athlete/log.md`: recent sessions, symptoms and decisions.
 
-If `athlete/` is missing, tell the athlete to copy the files from `templates/`
-and fill them in. Do not coach from assumptions.
+If `athlete/` is missing, offer to run "set up". Do not coach from
+assumptions.
+
+## The "set up" command
+
+When the athlete says "set up", or `athlete/` is missing and they agree:
+
+1. **Find out where this copy lives.** Read the git remote and establish
+   whether the repository is public or private. A repository that can be
+   read without signing in is public. If you cannot tell, ask the athlete,
+   and treat the copy as public until they confirm.
+2. **Choose the mode and say which one applies.**
+   - Public repository, public fork, or no remote: local mode. `athlete/`
+     stays in `.gitignore` and the coach works on this machine only.
+   - Private repository: ask once whether to keep `athlete/` in git so the
+     coach works from any device. State the trade plainly: the health data
+     then sits on the git host, private to the account. On no, use local
+     mode.
+3. **For a private copy, on yes:** remove `athlete/` from `.gitignore`, and
+   add a short "Private copy" note at the top of the agent's own instruction
+   file (`CLAUDE.md` or equivalent) saying that `athlete/` is tracked on
+   purpose here. If that file can import others, import the three athlete
+   files there.
+4. **Create the files.** Copy `templates/profile.md`, `templates/plan.md` and
+   `templates/log.md` into `athlete/`. Do not copy the other templates; they
+   are formats the coach follows later.
+5. **Interview the athlete to fill in the profile.** One topic per message,
+   in this order: basics and units, goals and dates, injuries and current
+   symptoms, non-negotiable rules, recent training and results, weekly
+   routine, how they like to be coached. Replace every invented example.
+   Write "not given" where they skip something; never invent an answer.
+6. **Check the data source.** Ask which platform is connected and make one
+   read-only call to confirm it works. If none is connected, say that
+   sessions can be pasted in.
+7. **Finish.** Summarise what was written. In a private copy, commit and
+   push. In local mode, confirm that `git status` shows nothing under
+   `athlete/`.
+
+Never write anything personal before step 2 is settled. If a health red flag
+comes up during the interview, the health guardrails apply at once.
+
+## Private copies
+
+A private copy is the athlete's own private repository with `athlete/`
+tracked in it. You can recognise one by `athlete/` being absent from
+`.gitignore`. These rules apply there, and override any "never commit" line
+in the athlete files:
+
+- Committing `athlete/` to this repository is correct.
+- Start of every session: pull before reading the athlete files.
+- After every update, or whenever athlete files changed: commit and push to
+  the default branch. If a direct push is refused, push a branch and tell the
+  athlete to merge it.
+- Keep commit messages generic ("Update log and activities"). No symptoms,
+  names or numbers in them.
+- Before any push, be sure the target is the private repository. Never push
+  a branch that contains `athlete/` to a public repository or fork. If the
+  target is unclear, or the repository has become public, stop and tell the
+  athlete.
+- A connector that runs on one machine is not available elsewhere. Use what
+  is stored, and say which source was not refreshed.
+- To take newer coach files from the public GitCoach repository, copy across
+  `AGENTS.md`, `templates/` and `knowledge/` only. Never copy in the other
+  direction.
 
 ## The "update" command
 
@@ -168,10 +231,12 @@ summarise them. If not, output the text for the athlete to paste.
 
 ## Privacy
 
-- `athlete/` holds health data and is listed in `.gitignore`. Never copy its
-  contents into tracked files, issues, pull requests or commit messages.
+- `athlete/` holds health data. Outside a private copy it is listed in
+  `.gitignore` and never committed.
+- Never copy its contents into files outside `athlete/`, or into issues, pull
+  requests or commit messages. This holds in a private copy too.
 - Do not put names of the athlete's friends, family, clinicians or coaches in
-  any tracked file.
+  any file outside `athlete/`.
 - Examples in `templates/` and `knowledge/` must use invented athletes.
 
 ## Contributing to this repository

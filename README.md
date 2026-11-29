@@ -36,6 +36,13 @@ everything about you stays in your private copy.
   Markdown file in `athlete/activities/`, with an index of your history. Your
   data stays readable by any agent, with or without a connector, and nothing
   is fetched twice.
+- **Decisions that get checked.** Every two weeks the coach looks back at
+  its own decisions in your log, compares each with what happened, and says
+  how many worked. A pattern seen twice becomes a line in your profile. That
+  is how it gets better at coaching you in particular.
+- **Numbers that are calculated.** Weekly totals, paces and trends are
+  worked out with code from your stored sessions where the agent can run
+  it, and labelled as estimates where it cannot.
 - **Shared knowledge.** [knowledge/](knowledge/README.md) holds coaching
   topics that apply to many athletes, one per file. Most are drafts that
   still need sources.

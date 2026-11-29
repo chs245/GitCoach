@@ -45,6 +45,14 @@ This replaces the cloud drive approach published earlier the same day.
   records what was tried, kept and dropped on the way to this design:
   storage options, connectors, set up from history, other assistants, and
   what is still untested.
+- **The coach reviews its own decisions.** Every two weeks it compares each
+  decision in the log with what followed, gives a verdict, changes the plan
+  where the evidence says so, and promotes a pattern to the profile only
+  after seeing it twice. The log template has a review format.
+- **Numbers are calculated, not estimated.** Where the agent can run code,
+  totals, paces and trends are computed from the stored sessions.
+- **"set up" also clears the invented examples** from the copied log and
+  plan, not only from the profile.
 - **A second opinion from another assistant.** Because everything is stored
   as Markdown, a second assistant can read your private copy and review the
   plan and log without its own connection to your training platform. The

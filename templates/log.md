@@ -18,6 +18,23 @@ entries below are invented. Delete them when you start.
 - Decision: what changes, or "no change".
 ```
 
+## Review format
+
+Every two weeks the coach looks back at the decisions above and records
+what came of them.
+
+```
+## Review, (weekday, date): (first date) to (last date)
+
+| Decision | Expected | What happened | Verdict |
+| --- | --- | --- | --- |
+| (from the log) | (what it was meant to achieve) | (from sessions and your report) | worked / did not work / not followed / too early |
+
+- Worked: (number) of (number).
+- Changes to the plan: what, or "none".
+- Patterns seen at least twice: what, with dates, or "none yet".
+```
+
 ## Tuesday 5 January 2027 (example)
 
 - Session: 6.1 km easy on flat road, 40:05.

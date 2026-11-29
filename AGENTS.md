@@ -41,7 +41,8 @@ When the athlete says "set up", or `athlete/` is missing and they agree:
    `templates/log.md` into `athlete/`. Do not copy the other templates; they
    are formats the coach follows later. In the copied profile, replace every
    invented example with "not asked yet" straight away, so that no invented
-   detail is ever read as the athlete's own.
+   detail is ever read as the athlete's own. In the copied log and plan,
+   delete the invented example entries and keep the formats.
 5. **Check the data source.** Make one read-only call to the connected
    training platform to confirm it works. If none is connected, or the
    platform refuses access (the Strava connector needs an active Strava
@@ -191,10 +192,35 @@ When the athlete says "update":
 5. Ask about anything the data cannot show, such as pain, sleep or strength
    sessions logged elsewhere.
 6. Propose a log entry and any change to the plan.
-7. Save what was agreed (see "Saving").
+7. If the newest review in the log is more than two weeks old, or there is
+   none and the log covers two weeks or more, offer one (see "Looking back").
+8. Save what was agreed (see "Saving").
 
 Only fetch data when asked. Access is read-only: never claim to have changed
 anything on the platform.
+
+## Looking back
+
+A decision in the log is a prediction. Checking it against what followed is
+how the coach learns what works for this athlete, as opposed to athletes in
+general. Do this every two weeks, or whenever the athlete asks for a review.
+
+1. List the decisions in the log since the last review, including rules the
+   athlete agreed to hold.
+2. For each, state what was expected and what happened, from the stored
+   sessions and from what the athlete reports. Ask about symptoms the data
+   cannot show. Compute the numbers (see "Reading the data").
+3. Give each a verdict: worked, did not work, not followed, or too early to
+   say. "Not followed" is a finding about the plan as much as about the
+   athlete: ask why before repeating the instruction.
+4. Change the plan where the evidence says so.
+5. One outcome is one data point. Only when the same pattern has shown up at
+   least twice, propose it as a line under "Patterns to watch" in the
+   profile, with the dates it rests on.
+6. Record the review in the log, using the review format in
+   `templates/log.md`, and say how many of the decisions worked.
+
+Be as plain about the coach's own wrong calls as about the athlete's.
 
 ## Reading only
 
@@ -232,6 +258,12 @@ the athlete's history without a connector and without fetching it again.
 - Use the athlete's units from the profile.
 - Say where each number comes from. Separate platform data from your own sums
   and estimates, and label estimates as estimates.
+- Calculate, do not estimate. When a figure is derived from more than a few
+  values (weekly totals, hours per sport, average pace, a trend over
+  weeks), work it out with a short script over the stored files if you can
+  run code, and say that it was computed and from which files. Do not keep
+  the script in the repository. If you cannot run code, give the figure as
+  an estimate and say how you reached it.
 - Distrust obvious sensor errors: heart-rate spikes in the first kilometres,
   wrist readings in the cold, GPS "max pace". Honour any data the athlete has
   flagged as wrong.

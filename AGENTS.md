@@ -34,20 +34,70 @@ When the athlete says "set up", or `athlete/` is missing and they agree:
    on that computer only.
 3. **Private repository:** remove `athlete/` from `.gitignore` so the data is
    saved with the repository. If the agent's own instruction file can import
-   others (`CLAUDE.md` or equivalent), add imports of the three athlete files
-   to it.
+   others, add the three athlete files to it. For `CLAUDE.md` that means
+   three lines: `@athlete/profile.md`, `@athlete/plan.md` and
+   `@athlete/log.md`.
 4. **Create the files.** Copy `templates/profile.md`, `templates/plan.md` and
    `templates/log.md` into `athlete/`. Do not copy the other templates; they
-   are formats the coach follows later.
-5. **Interview the athlete to fill in the profile.** One topic per message,
-   in this order: basics and units, goals and dates, injuries and current
-   symptoms, non-negotiable rules, recent training and results, weekly
-   routine, how they like to be coached. Replace every invented example.
-   Write "not given" where they skip something; never invent an answer.
-6. **Check the data source.** Ask which platform is connected and make one
-   read-only call to confirm it works. If none is connected, say that
-   sessions can be pasted in.
-7. **Finish.** Summarise what was written, then save (see "Saving").
+   are formats the coach follows later. In the copied profile, replace every
+   invented example with "not asked yet" straight away, so that no invented
+   detail is ever read as the athlete's own.
+5. **Check the data source.** Make one read-only call to the connected
+   training platform to confirm it works. If none is connected, or the
+   platform refuses access (the Strava connector needs an active Strava
+   subscription), say so plainly, say that sessions can be pasted in, skip
+   step 6 and ask about training history in step 8 instead.
+6. **Read the history before asking anything.** The athlete should not have
+   to describe what the platform already knows. Tell them first that this
+   takes several minutes.
+   - **The list.** Fetch the activities of the last 12 months, summaries
+     only, and write `athlete/activities/index.md` from it. A year can be
+     several hundred activities over several pages; keep only the fields the
+     index needs. Leave out entries with no distance and no duration worth
+     counting, and count an obvious duplicate upload once.
+   - **Detail, for a few sessions only.** A list usually carries no heart
+     rate, so fetch detail for:
+     - up to eight races, newest first. A race is a session the platform
+       tags as a race, or one whose name is plainly an event. The legs of a
+       multisport event are one race. If you are unsure, list it under
+       "possible races" for the athlete to confirm; do not decide silently.
+     - the ten most recent ordinary sessions in the athlete's main sport that
+       have heart rate. Ordinary means not a race and not tagged or named as
+       a hard session. When in doubt, count it as ordinary.
+     Save each as an activity file. Do not fetch detail for anything else.
+   - **The draft.** Write these into `athlete/profile.md`:
+     - units, and the sports the athlete does;
+     - sessions, hours and distance per week by sport, for the last 12
+       months and for the last 12 weeks;
+     - any gap of three weeks or more, overall and for each sport;
+     - the usual shape of the week: which days, the long-session day, and
+       its typical duration and distance;
+     - easy pace: the range that holds the middle half of the ordinary
+       sessions in the main sport, by average pace, with road and trail
+       apart where the platform tells them apart;
+     - easy heart rate: average heart rate against pace for the ten ordinary
+       sessions you fetched;
+     - the highest heart rate in the sessions you fetched, ignoring obvious
+       sensor spikes, and say that it comes from those sessions only;
+     - races and best efforts with date, distance and time, marked as the
+       platform's times, not official results.
+   - Say how many activities and which dates you looked at, and how many of
+     them in detail. Label every derived number as an estimate and say how
+     you got it.
+7. **Show the draft and ask what is wrong.** One message with the numbers
+   above, short enough to read on a phone. Correct what the athlete
+   corrects; their word outranks the data. Propose one easy rule, the slow
+   end of the easy pace range with the heart rate that goes with it, give
+   the reason in a sentence, and ask whether to adopt it as a non-negotiable.
+8. **Interview only for what the data cannot show.** One topic per message,
+   in this order: basics the platform does not hold (age, and anything in
+   "About me" still marked "not asked yet"), goals and dates, injuries and
+   current symptoms, other non-negotiable rules, training logged elsewhere
+   (strength, another app) and anything the history raised, such as a sport
+   that stopped, how they like to be coached. Write "not given" where they
+   skip something; never invent an answer.
+9. **Finish.** Check that no "not asked yet" and no invented example is left
+   in the profile. Summarise what was written, then save (see "Saving").
 
 If a health red flag comes up during the interview, the health guardrails
 apply at once.

@@ -46,9 +46,19 @@ training data, and saves updates to your plan and log.
   <img src="assets/start-6.svg" width="49%" alt="Your data: private, plain Markdown and portable. Nothing flows back to the public project.">
 </p>
 
-Three steps, no git commands. You need a free GitHub account and an AI agent
-that can work on a GitHub repository. The steps below use Claude, which also
-works from the phone app.
+### What you need
+
+- **A GitHub account.** A free one is enough. It holds your private copy.
+- **A Strava subscription**, if you want the coach to read your training
+  from Strava. Strava's connector for AI agents only works with an active
+  subscription. Without one you can still use GitCoach by pasting or
+  exporting your sessions into the conversation, but set up and updates take
+  more effort.
+- **An AI agent that can work on a GitHub repository.** The steps below use
+  Claude and its Code tab, which also works from the phone app. Check that
+  your Claude plan includes it.
+
+### Three steps, no git commands
 
 1. **Create your private copy.**
    [Create a copy from this template](https://github.com/chs245/GitCoach/generate)
@@ -63,8 +73,10 @@ works from the phone app.
    phone app can open your repository.
 3. **Say "set up".** In the Claude app on any device, open the Code tab,
    pick your repository and say **set up**. The coach checks that the
-   repository is private, creates your athlete files and interviews you to
-   fill in your profile.
+   repository is private, reads your last 12 months of training and drafts
+   your profile from it: weekly volume, usual week, easy pace and heart
+   rate, races. You correct the draft, then it asks only about what the data
+   cannot show, such as goals and injuries.
 
 From then on, open your repository from any device and say **update**. The
 coach fetches your new sessions, saves them, compares them with the plan,
@@ -185,9 +197,12 @@ agent's own documentation for connectors.
   changes back needs an agent that can commit and push. Only Claude has been
   tested.
 - **One data source.** The instructions assume a single training platform.
+- **Set up takes several minutes.** Reading a year of training means a few
+  hundred activities. The coach tells you before it starts.
 - **Not yet tested by a new user.** Reading, saving and syncing have been
-  tested from a phone on an existing copy. The "set up" interview on a fresh
-  copy has not.
+  tested from a phone on an existing copy. Building the profile from history
+  has been dry-run on a fresh copy on a computer. The whole of "set up" on a
+  fresh copy from a phone, including the interview, has not.
 
 ## Disclaimer
 

@@ -32,6 +32,18 @@ This replaces the cloud drive approach published earlier the same day.
 - **The coach checks for a newer version** during an update and offers to
   bring in the latest files. It never refreshes without asking.
 - **Getting-started slides** at the top of the README's quick start.
+- **"set up" builds your profile from your history.** The coach reads the
+  last 12 months from your training platform and drafts weekly volume, the
+  shape of your week, easy pace and heart rate, highest heart rate and
+  races. You correct the draft, and it then asks only about what the data
+  cannot show. A dry run on a fresh copy against a real year of training
+  shaped the wording: heart rate comes from ten recent ordinary sessions,
+  because activity lists do not carry it, and unclear races are listed for
+  you to confirm instead of guessed. Expect the reading to take several
+  minutes.
+- **Minimum requirements are stated** in the README: a GitHub account, a
+  Strava subscription if the coach should read from Strava, and an agent
+  that can work on a repository.
 
 ### Removed
 

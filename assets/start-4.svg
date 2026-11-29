@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-labelledby="t d">
   <title id="t">GitCoach, getting started, slide 4 of 6: Say "set up"</title>
-  <desc id="d">In the Claude app, open the Code tab and pick your repository. The coach checks that it is private, then interviews you about your goals, injuries, rules and week. Works on any device.</desc>
+  <desc id="d">In the Claude app, open the Code tab and pick your repository. The coach reads your last 12 months of training, drafts your profile, then asks about goals and injuries. You correct the draft. Your word outranks the data.</desc>
   <rect width="800" height="500" rx="28" fill="#14213d"/>
   <g transform="translate(56 44) scale(0.1016)">
     <path d="M136 72 H376 A72 72 0 0 1 448 144 V304 A72 72 0 0 1 376 376 H232 L136 452 V376 A72 72 0 0 1 64 304 V144 A72 72 0 0 1 136 72 Z" fill="#f77f3f"/>
@@ -10,9 +10,9 @@
   <text x="744" y="80" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" fill="#8d99b5">4 / 6</text>
   <text x="56" y="158" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="46" font-weight="700" fill="#ffffff">Say "set up"</text>
   <text x="56" y="220" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" fill="#dbe2f0">In the Claude app, open the Code tab and</text>
-  <text x="56" y="258" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" fill="#dbe2f0">pick your repository. The coach checks that</text>
-  <text x="56" y="296" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" fill="#dbe2f0">it is private, then interviews you about</text>
-  <text x="56" y="334" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" fill="#dbe2f0">your goals, injuries, rules and week.</text>
+  <text x="56" y="258" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" fill="#dbe2f0">pick your repository. The coach reads your</text>
+  <text x="56" y="296" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" fill="#dbe2f0">last 12 months of training, drafts your</text>
+  <text x="56" y="334" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" fill="#dbe2f0">profile, then asks about goals and injuries.</text>
   <rect x="56" y="424" width="6" height="34" rx="3" fill="#f77f3f"/>
-  <text x="78" y="449" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" fill="#ffd9c2">Works on any device.</text>
+  <text x="78" y="449" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" fill="#ffd9c2">You correct the draft. Your word outranks the data.</text>
 </svg>

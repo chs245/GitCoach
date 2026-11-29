@@ -55,8 +55,9 @@ training data, and saves updates to your plan and log.
   exporting your sessions into the conversation, but set up and updates take
   more effort.
 - **An AI agent that can work on a GitHub repository.** The steps below use
-  Claude and its Code tab, which also works from the phone app. Check that
-  your Claude plan includes it.
+  Claude and its Code tab, which also works from the phone app. That needs a
+  paid Claude plan, Pro or higher; the free plan does not include the Code
+  tab. See [Claude's pricing](https://claude.com/pricing) for current plans.
 
 ### Three steps, no git commands
 

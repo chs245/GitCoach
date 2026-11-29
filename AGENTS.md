@@ -72,10 +72,28 @@ change that is not on the main branch is lost to the next session.
   Never push anything that contains `athlete/` to a public repository or
   fork. If the repository has become public, stop and tell the athlete.
 - Confirm in one line what was saved.
-- When the athlete asks for the latest GitCoach files, copy `AGENTS.md`,
-  `templates/` and `knowledge/` from the public GitCoach repository into the
-  private copy, leave `athlete/` alone, and save. Never copy anything in the
-  other direction.
+
+## The private copy and the public repository
+
+The public GitCoach repository (https://github.com/chs245/GitCoach) holds the
+coach: this file, `templates/`, `knowledge/` and the documentation. A private
+copy holds the same files plus `athlete/`. Files move from public to private
+only.
+
+- **Bringing in the latest files.** When the athlete asks for the latest
+  GitCoach files, replace `AGENTS.md`, `templates/`, `knowledge/`,
+  `README.md` and `CHANGELOG.md` in the private copy with the current public
+  versions, then save. Tell the athlete what changed, from `CHANGELOG.md`.
+- **Never replace** `athlete/`, `CLAUDE.md` or `.gitignore` during a refresh.
+  The last two differ between the repositories on purpose: the public
+  versions would stop the private copy loading and saving the athlete files.
+- **Nothing goes back.** Never copy or push anything from a private copy to
+  the public repository or to a fork of it.
+- **Do not edit the coach files in a private copy.** A change to `AGENTS.md`,
+  `templates/` or `knowledge/` made there is lost at the next refresh. If the
+  athlete wants the coach to behave differently for them, write the rule in
+  their profile. If the change would help every athlete, say so and point
+  them to the Contributing section of the README; do not make it here.
 
 ## The "update" command
 

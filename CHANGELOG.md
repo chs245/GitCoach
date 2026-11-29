@@ -20,6 +20,11 @@ This replaces the cloud drive approach published earlier the same day.
   directly to the main branch, so the next session on any device starts from
   current data. In testing, a cloud session left its work on a side branch
   until it was told to push to main; the instructions now say so firmly.
+- **The two repositories are explained.** The README has a new section,
+  "Your copy and this repository": what lives where, what to change where,
+  how to get a newer version, and why `CLAUDE.md` and `.gitignore` are never
+  replaced. The coach follows matching rules in `AGENTS.md` and no longer
+  edits the coach files inside a private copy.
 
 ### Removed
 

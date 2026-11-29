@@ -18,7 +18,8 @@ private copy, as plain Markdown that any agent can read.
   hold. It contains nothing about any particular athlete.
 - **Your private copy.** You make a private copy of this repository. Your
   profile, plan and training log are saved in its `athlete/` folder and
-  nowhere else.
+  nowhere else. [Your copy and this repository](#your-copy-and-this-repository)
+  explains how the two relate.
 - **Stored activities.** Each session the coach fetches is saved as a
   Markdown file in `athlete/activities/`, with an index of your history. Your
   data stays readable by any agent, with or without a connector, and nothing
@@ -60,12 +61,54 @@ change.
 No training platform connector? Paste or export your session data into the
 conversation instead.
 
+## Your copy and this repository
+
+After the quick start there are two repositories: this public one, which is
+the coach, and your private copy, which is the coach plus you. Files only
+ever move one way, from public to private.
+
+| Content | This public repository | Your private copy |
+| --- | --- | --- |
+| `AGENTS.md`, `templates/`, `knowledge/` | The originals | Copies, refreshed when you ask |
+| `README.md`, `CHANGELOG.md`, licence, logo | The originals | Copies |
+| `athlete/`: profile, plan, log, activities | Never | The only place it exists |
+| `CLAUDE.md` | One line that loads `AGENTS.md` | The same, plus your athlete files |
+| `.gitignore` | Keeps `athlete/` out | Lets `athlete/` in |
+
+### What changes where
+
+- **Your training** is saved in your private copy: log entries, plan changes,
+  profile updates and new activities. This is everyday use, and the coach
+  does it for you.
+- **How the coach behaves for everyone** is changed here, in the public
+  repository: a better rule in `AGENTS.md`, a new knowledge file, a clearer
+  template. See [Contributing](#contributing).
+- **How the coach behaves for you alone** belongs in your profile, for
+  example under your non-negotiable rules. Do not edit `AGENTS.md`,
+  `templates/` or `knowledge/` in your private copy: the next refresh
+  replaces them.
+
 ### Getting a newer version
 
-Your copy does not follow this repository by itself. Ask the coach to "bring
-in the latest GitCoach files": it copies `AGENTS.md`, `templates/` and
-`knowledge/` from this public repository and leaves `athlete/` alone.
+The two repositories are not linked, and nothing syncs by itself. When this
+repository improves, ask your coach to "bring in the latest GitCoach files".
+It replaces `AGENTS.md`, `templates/`, `knowledge/`, `README.md` and
+`CHANGELOG.md` in your copy with the current public versions and saves.
 [CHANGELOG.md](CHANGELOG.md) says what changed.
+
+Three things are never touched by a refresh:
+
+- `athlete/`, which holds everything about you.
+- `CLAUDE.md` and `.gitignore`, which differ between the two repositories on
+  purpose. With the public versions, your copy would stop loading your
+  athlete files and would stop saving them.
+
+### Nothing goes back
+
+Your private copy is never pushed to this repository, to a fork of it, or to
+any public place. The coach is told to refuse. If you want to contribute an
+improvement, make it in a separate fork of this repository that contains
+none of your data.
 
 ## Using it with other agents, or on a computer
 

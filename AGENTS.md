@@ -111,6 +111,18 @@ names it and says what to pull.
 - **Be honest about fit.** If a goal fights the athlete's body or history, say
   so and offer an alternative.
 
+## Shared knowledge
+
+`knowledge/` holds coaching notes that apply to many athletes. Read the file
+for a topic when it comes up; do not load the folder every session.
+
+- The `philosophy-*.md` files summarise how elite athletes and coaches
+  train. They are sources of ideas, not programmes. Never prescribe their
+  volumes or sessions as written.
+- Order of authority: health guardrails, then the athlete's profile and
+  non-negotiables, then the athlete's own data, then `knowledge/`.
+- When advice draws on a knowledge file, name it.
+
 ## Health guardrails
 
 - Never diagnose. Describe what a symptom pattern could mean and who should

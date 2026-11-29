@@ -18,6 +18,23 @@ reflects common coaching practice, not verified evidence. Treat it that way.
 | [reading-activity-data.md](reading-activity-data.md) | Interpreting sessions from device data | Draft |
 | [race-pacing.md](race-pacing.md) | Pacing a race | Draft |
 | [choosing-events.md](choosing-events.md) | Matching events to the athlete | Draft |
+| [philosophy-van-der-poel.md](philosophy-van-der-poel.md) | Training philosophy: Nils van der Poel | Sourced (one primary document) |
+| [philosophy-norwegian-threshold.md](philosophy-norwegian-threshold.md) | Training philosophy: the Norwegian threshold model | Sourced (one primary article) |
+| [philosophy-seiler-polarised.md](philosophy-seiler-polarised.md) | Training philosophy: Seiler and polarised training | Sourced (one review paper) |
+| [philosophy-lydiard.md](philosophy-lydiard.md) | Training philosophy: Arthur Lydiard | Sourced (one incomplete copy) |
+
+## Training philosophies
+
+The `philosophy-*.md` files summarise how one coach, athlete or researcher
+trains or says athletes should train. They differ from the topic files:
+
+- Each is a summary in our own words of a published source, with a link.
+  The sources are copyrighted. Never copy them into this repository.
+- Most were written by or about elite athletes. Every file says who the
+  source was written for, what transfers to an amateur and what does not.
+- They disagree with each other. That is expected: they are sources of
+  ideas, not rules.
+- They never outrank an athlete's profile or the health guardrails.
 
 ## Rules for this folder
 

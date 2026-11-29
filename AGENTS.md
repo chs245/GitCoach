@@ -114,10 +114,15 @@ change that is not on the main branch is lost to the next session.
   branch before reading the athlete files.
 - After every update, and whenever athlete files changed: commit, then push
   **directly to the main branch** (for example `git push origin HEAD:main`).
-  Do not leave the work on a session or feature branch, and do not open a
-  pull request.
+  Push to main only: do not also push the session or feature branch you are
+  working on, and do not open a pull request.
 - If the push to main is refused, say so plainly, push a branch instead and
   tell the athlete it needs merging before the next session.
+- Tidy up when you can. If you have ordinary git access, as on the
+  athlete's own computer, delete remote branches named `claude/...` whose
+  commits are all on main already. Never delete a branch that holds work
+  main does not have: tell the athlete about it instead. In a cloud session
+  you may not be allowed to delete branches; then leave them.
 - Keep commit messages generic ("Update log, 29 Nov"). No symptoms, names or
   numbers in them.
 - Before any push, be sure the target is the athlete's private repository.

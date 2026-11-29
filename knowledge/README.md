@@ -23,6 +23,17 @@ reflects common coaching practice, not verified evidence. Treat it that way.
 | [philosophy-seiler-polarised.md](philosophy-seiler-polarised.md) | Training philosophy: Seiler and polarised training | Sourced (one review paper) |
 | [philosophy-lydiard.md](philosophy-lydiard.md) | Training philosophy: Arthur Lydiard | Sourced (one incomplete copy) |
 
+## About the project
+
+| File | Topic | Status |
+| --- | --- | --- |
+| [project-design-decisions.md](project-design-decisions.md) | Why GitCoach works the way it does: what was tried, kept and dropped | Sourced, dated 29 Nov 2026 |
+
+This file is about the project, not about coaching. It records which storage
+options, connectors and assistants were tested, and why the design ended up
+as a private copy on GitHub. Much of it depends on what products offered on
+its date, so check before repeating a claim.
+
 ## Training philosophies
 
 The `philosophy-*.md` files summarise how one coach, athlete or researcher

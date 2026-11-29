@@ -41,6 +41,10 @@ This replaces the cloud drive approach published earlier the same day.
   because activity lists do not carry it, and unclear races are listed for
   you to confirm instead of guessed. Expect the reading to take several
   minutes.
+- **The reasoning is written down.** `knowledge/project-design-decisions.md`
+  records what was tried, kept and dropped on the way to this design:
+  storage options, connectors, set up from history, other assistants, and
+  what is still untested.
 - **Troubleshooting notes** in the README, from problems met while testing:
   a new repository that does not appear in the Claude app, a missing cloud
   environment, a refused training connector, and work left on a side branch.

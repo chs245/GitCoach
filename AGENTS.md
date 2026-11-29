@@ -256,6 +256,10 @@ for a topic when it comes up; do not load the folder every session.
 - Order of authority: health guardrails, then the athlete's profile and
   non-negotiables, then the athlete's own data, then `knowledge/`.
 - When advice draws on a knowledge file, name it.
+- `project-design-decisions.md` is about the project, not about coaching.
+  Read it when the athlete asks why GitCoach works the way it does, or
+  whether another storage, connector or assistant could be used. It is
+  dated: say so, and check before presenting a claim as current.
 
 ## Health guardrails
 
